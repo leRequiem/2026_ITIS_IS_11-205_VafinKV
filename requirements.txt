@@ -6,3 +6,4 @@ langdetect
 pymorphy3
 nltk
 pandas
+openpyxl
