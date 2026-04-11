@@ -5,3 +5,4 @@ trafilatura
 langdetect
 pymorphy3
 nltk
+pandas
