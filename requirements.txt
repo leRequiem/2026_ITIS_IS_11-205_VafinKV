@@ -3,3 +3,5 @@ beautifulsoup4
 lxml
 trafilatura
 langdetect
+pymorphy3
+nltk
